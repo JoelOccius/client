@@ -1,0 +1,193 @@
+{
+  "home": "Início",
+  "about": "Sobre",
+  "services": "Serviços",
+  "events": "Eventos",
+  "sermons": "Sermões",
+  "leadership": "Liderança",
+  "blog": "Blog",
+  "blogDetail": "Detalhe do Blog",
+  "donate": "Doar",
+  "contact": "Contato",
+  "gallery": "Galeria",
+  "ministries": "Ministérios",
+  "testimonials": "Testemunhos",
+  "faq": "FAQ",
+  "resources": "Recursos",
+  "dashboard": "Painel",
+  "dashboardLayout": "Layout do Painel",
+  "brothers": "Irmãos",
+  "sisters": "Irmãs",
+  "youth": "Juventude",
+  "children": "Crianças",
+
+  
+  "welcome": "Bem-vindo à Igreja Pentecostal Mana! 🙏",
+  "verse": "Jesus Cristo é o caminho, a verdade e a vida. Venha receber Seu toque de amor.",
+  "pastors": "Pastores: Romón JR Martínez e Yolanda Reyes",
+  "sunday": "DOMINGO 14h30",
+  "wednesday": "QUARTA-FEIRA 19h00",
+  "phone": "📞 7165639141",
+  "address": "📍 735 CLEVELAND DR, CHEEKTOWAGA, NY 14225",
+  "blessing": "Paz e bênçãos para você!",
+  "enter": "Entrar",
+
+  
+  "about_title": "Sobre Nós",
+  "about_text": "Somos uma igreja pentecostal apaixonada pela adoração, oração e pela Grande Comissão.",
+
+  
+  "services_title": "Nossos Serviços",
+  "services_text": "Junte-se a nós em adoração, oração e estudo bíblico. Descubra oportunidades para crescer na fé e servir aos outros.",
+
+  
+  "events_title": "Próximos Eventos",
+  "events_text": "Mantenha-se conectado com nossa família da igreja através de cultos especiais, conferências e eventos comunitários.",
+
+  
+  "sermons_title": "Sermões",
+  "sermons_text": "Ouça mensagens poderosas que inspiram fé, esperança e amor em Cristo.",
+
+  
+  "blog_title": "Blog",
+  "blog_text": "Leia artigos inspiradores, reflexões e testemunhos que fortalecem sua fé.",
+
+  
+  "donate_title": "Doar",
+  "donate_text": "Sua generosidade nos ajuda a espalhar o Evangelho e apoiar nossa comunidade.",
+  "donate_button": "Doe Agora",
+
+  
+  "contact_title": "Contate-nos",
+  "contact_text": "Adoraríamos ouvir você. Preencha o formulário e entraremos em contato em breve.",
+  "contact_name": "Seu Nome",
+  "contact_email": "Seu Email",
+  "contact_message": "Sua Mensagem",
+  "contact_button": "Enviar Mensagem",
+
+  
+  
+  "gallery_title": "Galeria",
+  "gallery_worship": "Adoração",
+  "gallery_bible": "Bíblia",
+  "gallery_prayer": "Oração",
+  "gallery_choir": "Coral",
+  "gallery_community": "Comunidade",
+  "gallery_fellowship": "Comunhão",
+
+  
+  "ministries_title": "Ministérios",
+  "ministries_text": "Explore ministérios para crianças, jovens, adultos e alcance. Encontre seu lugar para servir.",
+
+  
+  "leadership_title": "Liderança",
+  "worship_leader": "Líder de Louvor",
+  "lead_pastor": "Pastores Senioles",
+  "youth_pastor": "Pastor de Jovens",
+
+  
+  "back_to_blog": "Voltar ao Blog",
+  "blog_post": "Postagem do Blog",
+  "blog_detail_text": "Esta é uma página de detalhe de blog de exemplo. Substitua pelo conteúdo buscado da sua API.",
+
+  
+  "admin_dashboard": "Painel Administrativo",
+  "members": "Membros",
+  "new_visitors": "Novos Visitantes",
+  "weekly_giving": "Ofertas Semanais",
+  "upcoming_events": "Próximos Eventos",
+  "dashboard_quote": "\"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.\"",
+
+  
+  "menu": "Menu",
+  "dashboard_menu": "Painel",
+  "faq_menu": "Perguntas Frequentes",
+  "gallery_menu": "Galeria",
+  "leadership_menu": "Liderança",
+  "ministries_menu": "Ministérios",
+  "prayer_request": "Pedido de Oração",
+  "profile": "Perfil",
+  "register": "Registrar",
+  "resources_menu": "Recursos",
+  "testimonials-menu": "Testemunhos",
+  "brothers_menu": "Irmãos",
+  "sisters_menu": "Irmãs",
+  "youth_menu": "Juventude",
+  "children_menu": "Crianças",
+
+  
+  "faq_title": "Perguntas Frequentes",
+  "faq_q1": "Que horas são os cultos de domingo?",
+  "faq_a1": "Nosso culto de domingo começa às 10h00 com louvor, seguido da pregação.",
+  "faq_q2": "Vocês têm programas para crianças?",
+  "faq_a2": "Sim! Temos ministério infantil durante os cultos de domingo.",
+  "faq_q3": "Como posso me envolver?",
+  "faq_a3": "Você pode participar de nossos ministérios, ser voluntário ou entrar em pequenos grupos durante a semana.",
+
+  
+  "login_title": "Entrar na Sua Conta",
+  "login_email": "Endereço de Email",
+  "login_email_placeholder": "Digite seu email",
+  "login_password": "Senha",
+  "login_password_placeholder": "Digite sua senha",
+  "login_button": "Entrar",
+  "login_no_account": "Não tem uma conta?",
+  "login_register": "Cadastre-se aqui",
+
+  
+  "register_title": "Criar uma Nova Conta",
+  "register_name": "Nome Completo",
+  "register_name_placeholder": "Digite seu nome completo",
+  "register_email": "Endereço de Email",
+  "register_email_placeholder": "Digite seu email",
+  "register_password": "Senha",
+  "register_password_placeholder": "Crie uma senha",
+  "register_button": "Cadastrar",
+  "register_have_account": "Já tem uma conta?",
+  "register_login": "Entre aqui",
+
+  
+  "brothers_title": "Ministério dos Irmãos",
+  "brother_role1": "Líder do Grupo",
+  "brother_role2": "Professor da Bíblia",
+  "brother_role3": "Coordenador de Oração",
+
+  
+  "sisters_title": "Ministério das Irmãs",
+  "sister_role1": "Líder do Grupo",
+  "sister_role2": "Cantora de Louvor",
+  "sister_role3": "Guerreira de Oração",
+
+  
+  "youth_title": "Ministério da Juventude",
+  "youth_role1": "Líder da Juventude",
+  "youth_role2": "Equipe de Louvor",
+  "youth_role3": "Organizador de Eventos",
+
+
+  
+  "children_title": "Ministério Infantil",
+  "children_role1": "Professor da Escola Dominical",
+  "children_role2": "Líder de Louvor Infantil",
+  "children_role3": "Coordenador de Atividades",
+
+  
+  
+  "testimonials_title": "O que as pessoas dizem",
+  "testimonial_1": "Eu me senti acolhido desde o primeiro dia!",
+  "testimonial_2": "Os sermões são bíblicos e edificantes.",
+  "testimonial_3": "Nossos filhos adoram o ministério infantil.",
+
+
+  "footer_copyright": "Church Starter. Todos os direitos reservados.",
+  "footer_verse": "Bendize, ó minha alma, ao Senhor! E tudo o que há em mim bendiga o seu santo nome!",
+  "footer_credit": "Site criado pelo programador JOEL OCCIUS",
+  "footer_Contact":"7168150457"
+
+
+
+
+
+
+
+}

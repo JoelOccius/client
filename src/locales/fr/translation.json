@@ -1,0 +1,229 @@
+{
+  "home": "Accueil",
+  "about": "À propos",
+  "services": "Services",
+  "events": "Événements",
+  "sermons": "Prédications",
+  "leadership": "Leadership",
+  "blog": "Blog",
+  "blogDetail": "Détail du Blog",
+  "donate": "Faire un don",
+  "contact": "Contact",
+  "gallery": "Galerie",
+  "ministries": "Ministères",
+  "testimonials": "Témoignages",
+  "faq": "FAQ",
+  "resources": "Ressources",
+  "dashboard": "Tableau de bord",
+  "dashboardLayout": "Disposition du tableau de bord",
+  "brothers": "Frères",
+  "sisters": "Sœurs",
+  "youth": "Jeunesse",
+  "children": "Enfants",
+
+  
+  "welcome": "Bienvenue à l'église Pentecôtiste Mana ! 🙏",
+  "verse": "Jésus-Christ est le chemin, la vérité et la vie. Viens recevoir son toucher d'amour.",
+  "pastors": "Pasteurs : Romón JR Martínez et Yolanda Reyes",
+  "sunday": "DIMANCHE 14h30",
+  "wednesday": "MERCREDI 19h00",
+  "phone": "📞 7165639141",
+  "address": "📍 735 CLEVELAND DR, CHEEKTOWAGA, NY 14225",
+  "blessing": "Paix et bénédictions pour toi !",
+  "enter": "Entrer",
+
+  
+  "about_title": "À propos de nous",
+  "about_text": "Nous sommes une église pentecôtiste passionnée par l'adoration, la prière et la Grande Commission.",
+
+  
+  "services_title": "Nos Services",
+  "services_text": "Rejoignez-nous dans l'adoration, la prière et l'étude biblique. Découvrez des opportunités de grandir dans la foi et de servir les autres.",
+
+  
+  "events_title": "Événements à Venir",
+  "events_text": "Restez connecté avec notre famille d'église grâce à des services spéciaux, des conférences et des événements communautaires.",
+
+  
+  "sermons_title": "Sermons",
+  "sermons_text": "Écoutez des messages puissants qui inspirent la foi, l'espérance et l'amour en Christ.",
+
+  
+  "blog_title": "Blog",
+  "blog_text": "Lisez des articles inspirants, des réflexions et des témoignages qui renforcent votre foi.",
+
+  
+  "donate_title": "Donner",
+  "donate_text": "Votre générosité nous aide à répandre l'Évangile et à soutenir notre communauté.",
+  "donate_button": "Donner Maintenant",
+
+  
+  "contact_title": "Contactez-nous",
+  "contact_text": "Nous aimerions avoir de vos nouvelles. Remplissez le formulaire et nous vous répondrons bientôt.",
+  "contact_name": "Votre Nom",
+  "contact_email": "Votre Email",
+  "contact_message": "Votre Message",
+  "contact_button": "Envoyer le Message",
+
+  
+  
+  "gallery_title": "Galerie",
+  "gallery_worship": "Adoration",
+  "gallery_bible": "Bible",
+  "gallery_prayer": "Prière",
+  "gallery_choir": "Chorale",
+  "gallery_community": "Communauté",
+  "gallery_fellowship": "Fraternité",
+
+  
+  "ministries_title": "Ministères",
+  "ministries_text": "Découvrez les ministères pour enfants, jeunes, adultes et l'évangélisation. Trouvez votre place pour servir.",
+
+  
+  "leadership_title": "Direction",
+  "worship_leader": "Chef de Louange",
+  "lead_pastor": "Pasteurs Principaux",
+  "youth_pastor": "Pasteur de Jeunesse",
+
+  
+  "back_to_blog": "Retour au Blog",
+  "blog_post": "Article du Blog",
+  "blog_detail_text": "Ceci est une page de détail de blog exemple. Remplacez par du contenu récupéré depuis votre API.",
+
+  
+  "admin_dashboard": "Tableau de Bord",
+  "members": "Membres",
+  "new_visitors": "Nouveaux Visiteurs",
+  "weekly_giving": "Don Hebdomadaire",
+  "upcoming_events": "Événements à Venir",
+  "dashboard_quote": "\"Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.\"",
+
+  
+  "menu": "Menu",
+  "dashboard_menu": "Tableau de Bord",
+  "faq_menu": "FAQ",
+  "gallery_menu": "Galerie",
+  "leadership_menu": "Leadership",
+  "ministries_menu": "Ministères",
+  "prayer_request": "Demande de Prière",
+  "profile": "Profil",
+  "register": "S'inscrire",
+  "resources_menu": "Ressources",
+  "testimonials_menu": "Témoignages",
+  "brothers_menu": "Frères",
+  "sisters_menu": "Sœurs",
+  "youth_menu": "Jeunesse",
+  "children_menu": "Enfants",
+
+  
+  "faq_title": "Questions Fréquemment Posées",
+  "faq_q1": "À quelle heure sont les services du dimanche ?",
+  "faq_a1": "Notre service du dimanche commence à 10h00 avec un temps de louange suivi de la prédication.",
+  "faq_q2": "Avez-vous des programmes pour les enfants ?",
+  "faq_a2": "Oui ! Nous proposons un ministère pour les enfants pendant les services du dimanche.",
+  "faq_q3": "Comment puis-je m'impliquer ?",
+  "faq_a3": "Vous pouvez rejoindre nos ministères, être bénévole ou participer à des petits groupes pendant la semaine.",
+
+  
+  "login_title": "Connexion à votre Compte",
+  "login_email": "Adresse Email",
+  "login_email_placeholder": "Entrez votre email",
+  "login_password": "Mot de Passe",
+  "login_password_placeholder": "Entrez votre mot de passe",
+  "login_button": "Se Connecter",
+  "login_no_account": "Vous n’avez pas de compte ?",
+  "login_register": "Inscrivez-vous ici",
+
+  
+  "register_title": "Créer un Nouveau Compte",
+  "register_name": "Nom Complet",
+  "register_name_placeholder": "Entrez votre nom complet",
+  "register_email": "Adresse Email",
+  "register_email_placeholder": "Entrez votre email",
+  "register_password": "Mot de Passe",
+  "register_password_placeholder": "Créez un mot de passe",
+  "register_button": "S'inscrire",
+  "register_have_account": "Vous avez déjà un compte ?",
+  "register_login": "Connectez-vous ici",
+
+  
+  "brothers_title": "Ministère des Frères",
+  "brother_role1": "Chef du Groupe",
+  "brother_role2": "Enseignant de la Bible",
+  "brother_role3": "Coordinateur de Prière",
+
+  
+  "sisters_title": "Ministère des Sœurs",
+  "sister_role1": "Chef du Groupe",
+  "sister_role2": "Chanteuse de Louange",
+  "sister_role3": "Guerrière de Prière",
+
+  
+  "youth_title": "Ministère des Jeunes",
+  "youth_role1": "Responsable Jeunesse",
+  "youth_role2": "Équipe de Louange",
+  "youth_role3": "Organisateur d'Événements",
+
+  
+  "children_title": "Ministère des Enfants",
+  "children_role1": "Enseignant de l’École du Dimanche",
+  "children_role2": "Responsable de Louange des Enfants",
+  "children_role3": "Coordinateur des Activités",
+
+  
+  "testimonials_title": "Ce que disent les gens",
+  "testimonial_1": "Je me suis senti accueilli dès le premier jour !",
+  "testimonial_2": "Les sermons sont bibliques et édifiants.",
+  "testimonial_3": "Nos enfants adorent le ministère des enfants.",
+
+  "footer_copyright": "Church Starter. Tous droits réservés.",
+  "footer_verse": "Bénis l'Éternel, mon âme ! Que tout ce qui est en moi bénisse son saint nom !",
+  "footer_credit": "Site créé par le programmeur JOEL OCCIUS",
+  "footer_Contact":"7168150457"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

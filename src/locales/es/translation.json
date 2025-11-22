@@ -1,0 +1,214 @@
+{
+  "home": "Inicio",
+  "about": "Acerca de",
+  "services": "Servicios",
+  "events": "Eventos",
+  "sermons": "Sermones",
+  "leadership": "Liderazgo",
+  "blog": "Blog",
+  "blogDetail": "Detalle del Blog",
+  "donate": "Donar",
+  "contact": "Contacto",
+  "gallery": "Galería",
+  "ministries": "Ministerios",
+  "testimonials": "Testimonios",
+  "faq": "Preguntas frecuentes",
+  "resources": "Recursos",
+  "dashboard": "Panel",
+  "dashboardLayout": "Diseño del Panel",
+  "brothers": "Hermanos",
+  "sisters": "Hermanas",
+  "youth": "Juventud",
+  "children": "Niños",
+  "welcome": "¡Bienvenidos a la iglesia pentecostal mana! 🙏",
+  "verse": "Jesucristo es el camino la verdad y la vida, ven a recibir su toque de amor.",
+  "pastors": "Pastores: Romón JR Martínez y Yolanda Reyes",
+  "sunday": "DOMINGO 2:30 PM",
+  "wednesday": "MIÉRCOLES 7:00 PM",
+  "phone": "📞 7165639141",
+  "address": "📍 735 CLEVELAND DR, CHEEKTOWAGA, NY 14225",
+  "blessing": "¡Paz y bendiciones para ti!",
+  "enter": "Entrar",
+
+  
+  "about_title": "Sobre Nosotros",
+  "about_text": "Somos una iglesia pentecostal apasionada por la adoración, la oración y la Gran Comisión.",
+
+  
+  "services_title": "Nuestros Servicios",
+  "services_text": "Únete a nosotros en adoración, oración y estudio bíblico. Descubre oportunidades para crecer en la fe y servir a los demás.",
+
+  
+  "events_title": "Próximos Eventos",
+  "events_text": "Mantente conectado con nuestra familia de la iglesia a través de servicios especiales, conferencias y eventos comunitarios.",
+
+  
+  "sermons_title": "Sermones",
+  "sermons_text": "Escucha mensajes poderosos que inspiran fe, esperanza y amor en Cristo.",
+
+  
+  "blog_title": "Blog",
+  "blog_text": "Lee artículos inspiradores, reflexiones y testimonios que fortalecen tu fe.",
+
+  
+  "donate_title": "Donar",
+  "donate_text": "Tu generosidad nos ayuda a difundir el Evangelio y apoyar a nuestra comunidad.",
+  "donate_button": "Dar Ahora",
+
+  
+  "contact_title": "Contáctanos",
+  "contact_text": "Nos encantaría saber de ti. Completa el formulario y nos pondremos en contacto pronto.",
+  "contact_name": "Tu Nombre",
+  "contact_email": "Tu Correo",
+  "contact_message": "Tu Mensaje",
+  "contact_button": "Enviar Mensaje",
+
+  
+  
+  "gallery_title": "Galería",
+  "gallery_worship": "Adoración",
+  "gallery_bible": "Biblia",
+  "gallery_prayer": "Oración",
+  "gallery_choir": "Coro",
+  "gallery_community": "Comunidad",
+  "gallery_fellowship": "Compañerismo",
+
+  
+  "ministries_title":"Ministerios",
+  "ministries_text": "Explora ministerios para niños, jóvenes, adultos y alcance. Encuentra tu lugar para servir.",
+
+  
+  "leadership_title": "Liderazgo",
+  "worship_leader": "Líder de Alabanza",
+  "lead_pastor": "Pastores Principales",
+  "youth_pastor": "Pastor de Jóvenes",
+
+  
+  "back_to_blog": "Volver al Blog",
+  "blog_post": "Publicación del Blog",
+  "blog_detail_text": "Esta es una página de detalle de blog de ejemplo. Reemplaza con contenido obtenido de tu API.",
+
+  
+  "admin_dashboard": "Panel de Administración",
+  "members": "Miembros",
+  "new_visitors": "Nuevos Visitantes",
+  "weekly_giving": "Ofrenda Semanal",
+  "upcoming_events": "Próximos Eventos",
+  "dashboard_quote": "\"Vengan a mí todos los que están trabajados y cargados, y yo les daré descanso.\"",
+
+  
+  "menu": "Menú",
+  "dashboard_menu": "Panel",
+  "faq_menu": "Preguntas Frecuentes",
+  "gallery_menu": "Galería",
+  "leadership_menu": "Liderazgo",
+  "ministries_menu": "Ministerios",
+  "prayer_request": "Petición de Oración",
+  "profile": "Perfil",
+  "register": "Registrarse",
+  "resources_menu": "Recursos",
+  "testimonials_menu": "Testimonios",
+  "brothers_menu": "Hermanos",
+  "sisters_menu": "Hermanas",
+  "youth_menu": "Juventud",
+  "children_menu": "Niños",
+
+  
+  "faq_title": "Preguntas Frecuentes",
+  "faq_q1": "¿A qué hora son los servicios del domingo?",
+  "faq_a1": "Nuestro servicio dominical comienza a las 10:00 AM con adoración y luego el sermón.",
+  "faq_q2": "¿Tienen programas para niños?",
+  "faq_a2": "¡Sí! Ofrecemos ministerio infantil durante los servicios del domingo.",
+  "faq_q3": "¿Cómo puedo participar?",
+  "faq_a3": "Puedes unirte a nuestros ministerios, ser voluntario o asistir a grupos pequeños durante la semana.",
+
+  
+  "login_title": "Iniciar Sesión en tu Cuenta",
+  "login_email": "Correo Electrónico",
+  "login_email_placeholder": "Introduce tu correo",
+  "login_password": "Contraseña",
+  "login_password_placeholder": "Introduce tu contraseña",
+  "login_button": "Ingresar",
+  "login_no_account": "¿No tienes una cuenta?",
+  "login_register": "Regístrate aquí",
+
+  
+  "register_title": "Crear una Nueva Cuenta",
+  "register_name": "Nombre Completo",
+  "register_name_placeholder": "Introduce tu nombre completo",
+  "register_email": "Correo Electrónico",
+  "register_email_placeholder": "Introduce tu correo",
+  "register_password": "Contraseña",
+  "register_password_placeholder": "Crea una contraseña",
+  "register_button": "Registrarse",
+  "register_have_account": "¿Ya tienes una cuenta?",
+  "register_login": "Inicia sesión aquí",
+
+  
+  "brothers_title": "Ministerio de Hermanos",
+  "brother_role1": "Líder del Grupo",
+  "brother_role2": "Maestro de la Biblia",
+  "brother_role3": "Coordinador de Oración",
+
+  
+  "sisters_title": "Ministerio de Hermanas",
+  "sister_role1": "Líder del Grupo",
+  "sister_role2": "Cantante de Alabanza",
+  "sister_role3": "Guerrera de Oración",
+
+  
+  "youth_title": "Ministerio de Jóvenes",
+  "youth_role1": "Líder Juvenil",
+  "youth_role2": "Equipo de Alabanza",
+  "youth_role3": "Organizador de Eventos",
+
+  
+  "children_title": "Ministerio de Niños",
+  "children_role1": "Maestro de Escuela Dominical",
+  "children_role2": "Líder de Alabanza Infantil",
+  "children_role3": "Coordinador de Actividades",
+
+  
+  "testimonials_title": "Lo que dice la gente",
+  "testimonial_1": "¡Me sentí bienvenida desde el primer día!",
+  "testimonial_2": "Los sermones son bíblicos y edificantes.",
+  "testimonial_3": "A nuestros hijos les encanta el ministerio infantil.",
+
+  "footer_copyright": "Church Starter. Todos los derechos reservados.",
+  "footer_verse": "¡Alaba al SEÑOR, alma mía! ¡Todo lo que hay en mí, alabe su santo nombre!",
+  "footer_credit": "Sitio web creado por el programador JOEL OCCIUS",
+  "footer_Contact":"7168150457"
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+}

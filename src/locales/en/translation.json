@@ -1,0 +1,215 @@
+{
+  "home": "Home",
+  "about": "About",
+  "services": "Services",
+  "events": "Events",
+  "sermons": "Sermons",
+  "leadership": "Leadership",
+  "blog": "Blog",
+  "blogDetail": "BlogDetail",
+  "donate": "Donate",
+  "contact": "Contact",
+  "gallery": "Gallery",
+  "ministries": "Ministries",
+  "testimonials": "Testimoials",
+  "faq": "FAQ",
+  "resources": "Resources",
+  "dashboard": "Dashboard",
+  "dashboardLayout": "DashboardLayout",
+  "brothers": "Brothers",
+  "sisters": "Sisters",
+  "youth": "Youth",
+  "children": "Children",
+  "welcome": "Welcome to Pentecostal Mana Church! 🙏",
+  "verse": "Jesus Christ is the way, the truth, and the life. Come receive His touch of love.",
+  "pastors": "Pastors: Romón JR Martínez and Yolanda Reyes",
+  "sunday": "SUNDAY 2:30 PM",
+  "wednesday": "WEDNESDAY 7:00 PM",
+  "phone": "📞 7165639141",
+  "address": "📍 735 CLEVELAND DR, CHEEKTOWAGA, NY 14225",
+  "blessing": "Peace and blessings for you!",
+  "enter": "Enter",
+
+  
+  
+  "about_title": "About Us",
+  "about_text": "We are a Pentecostal church passionate about worship, prayer, and the Great Commission.",
+
+  
+  "services_title": "Our Services",
+  "services_text": "Join us in worship, prayer, and Bible study. Discover opportunities to grow in faith and serve others.",
+
+  
+  "events_title": "Upcoming Events",
+  "events_text": "Stay connected with our church family through special services, conferences, and community events.",
+
+  
+  "sermons_title": "Sermons",
+  "sermons_text": "Listen to powerful messages that inspire faith, hope, and love in Christ.",
+
+  
+  "blog_title": "Blog",
+  "blog_text": "Read inspiring articles, reflections, and testimonies that strengthen your faith.",
+
+  
+  "donate_title": "Donate",
+  "donate_text": "Your generosity helps us spread the Gospel and support our community.",
+  "donate_button": "Give Now",
+
+  
+  "contact_title": "Contact Us",
+  "contact_text": "We would love to hear from you. Fill out the form below and we will get back to you soon.",
+  "contact_name": "Your Name",
+  "contact_email": "Your Email",
+  "contact_message": "Your Message",
+  "contact_button": "Send Message",
+
+  
+  
+  "gallery_title": "Gallery",
+  "gallery_worship": "Worship",
+  "gallery_bible": "Bible",
+  "gallery_prayer": "Prayer",
+  "gallery_choir": "Choir",
+  "gallery_community": "Community",
+  "gallery_fellowship": "Fellowship",
+
+  
+  "ministries_title":"  Ministries",
+  "ministries_text": "Explore ministries for kids, youth, adults, and outreach. Find your place to serve.",
+
+  
+  "leadership_title": "Leadership",
+  "worship_leader": "Worship Leader",
+  "lead_pastor": "Lead Pastors",
+  "youth_pastor": "Youth Pastor",
+
+  
+  "back_to_blog": "Back to Blog",
+  "blog_post": "Blog Post",
+  "blog_detail_text": "This is a sample blog detail page. Replace with content fetched from your API.",
+
+  
+  "admin_dashboard": "Admin Dashboard",
+  "members": "Members",
+  "new_visitors": "New Visitors",
+  "weekly_giving": "Weekly Giving",
+  "upcoming_events": "Upcoming Events",
+  "dashboard_quote": "\"Come to me, all you who labor and are heavily burdened, and I will give you rest.\"",
+
+  
+  "menu": "Menu",
+  "dashboard_menu": "Dashboard",
+  "faq_menu": "FAQ",
+  "gallery_menu": "Gallery",
+  "leadership_menu": "Leadership",
+  "ministries_menu": "Ministries",
+  "prayer_request": "Prayer Request",
+  "profile": "Profile",
+  "register": "Register",
+  "resources_menu": "Resources",
+  "testimonials_menu": "Testimonials",
+  "brothers_menu": "Brothers",
+  "sisters_menu": "Sisters",
+  "youth_menu": "Youth",
+  "children_menu": "Children",
+
+  
+  "faq_title": "Frequently Asked Questions",
+  "faq_q1": "What time are Sunday services?",
+  "faq_a1": "Our Sunday service starts at 10:00 AM with worship, followed by the sermon.",
+  "faq_q2": "Do you have programs for children?",
+  "faq_a2": "Yes! We offer children’s ministry during Sunday services.",
+  "faq_q3": "How can I get involved?",
+  "faq_a3": "You can join our ministries, volunteer, or attend small groups during the week.",
+
+  
+  "login_title": "Login to Your Account",
+  "login_email": "Email Address",
+  "login_email_placeholder": "Enter your email",
+  "login_password": "Password",
+  "login_password_placeholder": "Enter your password",
+  "login_button": "Login",
+  "login_no_account": "Don't have an account?",
+  "login_register": "Register here",
+
+  
+  "register_title": "Create a New Account",
+  "register_name": "Full Name",
+  "register_name_placeholder": "Enter your full name",
+  "register_email": "Email Address",
+  "register_email_placeholder": "Enter your email",
+  "register_password": "Password",
+  "register_password_placeholder": "Create a password",
+  "register_button": "Register",
+  "register_have_account": "Already have an account?",
+  "register_login": "Login here",
+
+  
+  "brothers_title": "Brothers Ministry",
+  "brother_role1": "Group Leader",
+  "brother_role2": "Bible Teacher",
+  "brother_role3": "Prayer Coordinator",
+
+  
+  "sisters_title": "Sisters Ministry",
+  "sister_role1": "Group Leader",
+  "sister_role2": "Worship Singer",
+  "sister_role3": "Prayer Warrior",
+
+  
+  "youth_title": "Youth Ministry",
+  "youth_role1": "Youth Leader",
+  "youth_role2": "Worship Team",
+  "youth_role3": "Event Organizer",
+
+  
+  "children_title": "Children Ministry",
+  "children_role1": "Sunday School Teacher",
+  "children_role2": "Children Worship Leader",
+  "children_role3": "Activities Coordinator",
+
+  
+  "testimonials_title": "What People Say",
+  "testimonial_1": "I felt welcomed from day one!",
+  "testimonial_2": "The sermons are biblical and uplifting.",
+  "testimonial_3": "Our kids love the children’s ministry.",
+
+  "footer_copyright": "Church Starter. All rights reserved.",
+  "footer_verse": "Praise the LORD, my soul! All that is within me, praise his holy name!",
+  "footer_credit": "Website created by programmer JOEL OCCIUS",
+  "footer_Contact":"7168150457"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+}
