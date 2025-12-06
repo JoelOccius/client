@@ -64,3 +64,45 @@ export default function Login() {
     </section>
   )
 }*/
+
+
+
+
+// src/Login.jsx
+import { useState } from "react";
+import { apiPost } from "./api";
+
+function Login() {
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+    try {
+      const data = await apiPost("/api/login", { email, password });
+      console.log("Login OK:", data);
+    } catch (err) {
+      console.error("Login echwe:", err);
+    }
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <input
+        type="email"
+        placeholder="E-mail"
+        value={email}
+        onChange={(e) => setEmail(e.target.value)}
+      />
+      <input
+        type="password"
+        placeholder="Mot de passe"
+        value={password}
+        onChange={(e) => setPassword(e.target.value)}
+      />
+      <button type="submit">Se connecter</button>
+    </form>
+  );
+}
+
+export default Login;
